@@ -1,0 +1,34 @@
+# Local build output and tools
+/out/
+/build/
+/.gradle/
+/.idea/
+/sdk/
+local.properties
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.jar
+*.aar
+*.zip
+
+# Signing material and credentials
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.properties
+
+# Logs and scratch
+*.log
+__pycache__/
+*.pyc
+.DS_Store

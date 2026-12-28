@@ -1,0 +1,11 @@
+Dive for Android
+Independent Android adaptation; not affiliated with or endorsed by OpenAI.
+
+Android-specific source, UI and implementation are published under the Apache
+License, Version 2.0. Adapted account/session concepts and code are attributed
+to the upstream Mobile Dive project and its contributors. See the original
+upstream notices in assets/MobileDive-NOTICE.txt and license in
+assets/MobileDive-LICENSE.txt.
+
+WebRTC is a separately licensed dependency; its license notice is preserved
+in assets/WebRTC-LICENSE.txt. Third-party dependencies retain their own licenses.

@@ -1,0 +1,6 @@
+<resources>
+<string name="access_description">Executa seus comandos explícitos por voz ou texto: abrir apps, ler a tela, tocar e deslizar. Só funciona durante uma tarefa iniciada por você. Pare a qualquer momento no botão flutuante. O modo visual envia capturas ao provedor escolhido.</string>
+<style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:windowLightStatusBar">true</item><item name="android:windowLightNavigationBar">true</item><item name="android:windowBackground">#F3F8FF</item><item name="android:statusBarColor">#F3F8FF</item><item name="android:navigationBarColor">#F3F8FF</item><item name="android:colorAccent">#1762EC</item><item name="android:windowActionModeOverlay">true</item>
+</style>
+</resources>
